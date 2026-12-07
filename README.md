@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Anes</h1>
-<p align="left"><a href="https://github-profile-trophy-liard-delta.vercel.app/?username=AnesC6">🏆 View my GitHub trophies</a></p>
 
 - 🌱 I’m currently learning **QGIS, Python, TypeScript**
 
